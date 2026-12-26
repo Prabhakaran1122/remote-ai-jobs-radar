@@ -1,4 +1,4 @@
-# Remote AI & Dev Jobs Radar + Execution Kit (Product #2, $0 Stack)
+# Remote AI & Dev Jobs Radar + Execution Kit ($0 Stack)
 
 An automated multi-source pipeline that pulls live remote AI & software roles from **Remotive**, **Jobicy**, and **Arbeitnow**, removes duplicates and stale posts, scores every role (`0–100`), tags skills/region/level/salary, and bundles an **AI Job Application & Cold Outreach Kit**.
 
